@@ -1,0 +1,8 @@
+Image 				|   Description 
+create-new-project-ss.png	->  create project page, also that have home page
+add-project-ss.png 		->  adding the project when click the save button 
+view-project-ss.png		->  that display the project detail also allow to add/delete task and delete project
+add-task-project-ss.png		->  adding new task and delete task
+validate-empty-input-ss.png     ->  check the value is empty or not, if empty so return and show error msg
+
+note: for styling I use tailwind css and styling done by self
